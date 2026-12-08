@@ -4,7 +4,7 @@
 This project demonstrates a three-branch enterprise network connecting regional offices in **Colombo, Kandy, and Badulla** using **Cisco Packet Tracer**. It focuses on WAN serial connectivity, subnetting (`/30` for WAN links and `/24` for LANs), and manual Static Routing configuration across multiple routers.
 
 ## 🌐 Network Topology
-![Network Topology](topology.png)
+![Network Topology](Screenshot%202026-12-09%20014822.png)
 
 ## 📋 IP Addressing Table
 
